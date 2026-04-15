@@ -1,0 +1,8 @@
+HOSPITAL SYSTEM LOGIN INFO
+
+Test User:
+Email: ayush2@test.com
+Password: 123456
+
+Note:
+These are demo credentials for testing only.
