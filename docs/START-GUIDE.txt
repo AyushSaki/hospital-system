@@ -1,0 +1,94 @@
+HOSPITAL MANAGEMENT SYSTEM - START GUIDE (MAC)
+
+=================================================
+1. OPEN PROJECT FOLDER
+=================================================
+
+cd ~/hospital-system
+
+
+=================================================
+2. OPEN IN VS CODE (OPTIONAL)
+=================================================
+
+code .
+
+
+=================================================
+3. START BACKEND SERVER
+=================================================
+
+Open NEW terminal tab:
+
+cd ~/hospital-system/backend
+node server.js
+
+Backend runs on:
+http://localhost:5001
+
+
+=================================================
+4. START FRONTEND
+=================================================
+
+Open ANOTHER terminal tab:
+
+cd ~/hospital-system/frontend
+npm start
+
+Frontend runs on:
+http://localhost:3000
+
+
+=================================================
+5. CHECK IF EVERYTHING WORKS
+=================================================
+
+Backend test:
+http://localhost:5001
+
+Frontend test:
+http://localhost:3000
+
+
+=================================================
+6. COMMON ISSUES FIX
+=================================================
+
+If backend not running:
+- Check MongoDB is running
+- Run: node server.js
+
+If frontend not loading:
+- Run: npm install
+- Then: npm start
+
+If port already in use:
+lsof -i :5001
+kill -9 PID
+
+
+=================================================
+7. IMPORTANT RULES
+=================================================
+
+- Backend MUST run first OR parallel
+- Do NOT close terminal running server
+- Do NOT delete node_modules
+- Keep .env file safe
+
+
+=================================================
+8. LOGIN DETAILS (TEST ONLY)
+=================================================
+
+Email: ayush2@test.com
+Password: 123456
+
+
+=================================================
+9. STOP SERVER
+=================================================
+
+Press:
+CTRL + C
